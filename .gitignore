@@ -10,3 +10,4 @@ output/
 *.swp
 *~
 .DS_Store
+.direnv/
