@@ -16,9 +16,10 @@ package:
   test:
     main: Test.Main
     dependencies:
+      - console
+      - effect
       - quickcheck
-      - gen
 
 workspace:
   packageSet:
-    registry: 77.13.1
+    registry: 87.4.0
