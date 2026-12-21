@@ -2,7 +2,7 @@ package:
   name: linear
   description: "Linear algebra for PureScript: vectors, matrices, quaternions (port of Edward Kmett's Haskell linear library)"
   publish:
-    version: 0.2.0
+    version: 0.2.1
     license: BSD-3-Clause
     location:
       githubOwner: afcondon
